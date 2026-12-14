@@ -44,15 +44,15 @@ void main() async {
 Future<void> logAppInfo(FirebaseApp firebaseApp) async {
   final info = await PackageInfo.fromPlatform();
   AppLogger.logInfo("🔥 App info:");
-  AppLogger.logInfo("  - App Name: ${info.appName}");
+  // AppLogger.logInfo("  - App Name: ${info.appName}");
   AppLogger.logInfo("  - Package Name / Bundle ID: ${info.packageName}");
-  AppLogger.logInfo("  - Version: ${info.version}");
-  AppLogger.logInfo("  - Build Number: ${info.buildNumber}");
+  // AppLogger.logInfo("  - Version: ${info.version}");
+  // AppLogger.logInfo("  - Build Number: ${info.buildNumber}");
 
-  AppLogger.logInfo("🔥 Firebase info:");
-  AppLogger.logInfo("  - App ID: ${firebaseApp.options.appId}");
+  // AppLogger.logInfo("🔥 Firebase info:");
+  // AppLogger.logInfo("  - App ID: ${firebaseApp.options.appId}");
   AppLogger.logInfo("  - Project ID: ${firebaseApp.options.projectId}");
-  AppLogger.logInfo("  - API Key: ${firebaseApp.options.apiKey}");
-  AppLogger.logInfo(
-      "  - Messaging Sender ID: ${firebaseApp.options.messagingSenderId}");
+  // AppLogger.logInfo("  - API Key: ${firebaseApp.options.apiKey}");
+  // AppLogger.logInfo(
+  //     "  - Messaging Sender ID: ${firebaseApp.options.messagingSenderId}");
 }

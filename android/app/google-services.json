@@ -7,6 +7,25 @@
   "client": [
     {
       "client_info": {
+        "mobilesdk_app_id": "1:737337961463:android:44d68fc8c292981d0cdcf2",
+        "android_client_info": {
+          "package_name": "com.example.amk_bank_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSMUH41FAQFE6tsg13f5R_a3kroWtYXeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
         "mobilesdk_app_id": "1:737337961463:android:13ce4a255e0fd8d70cdcf2",
         "android_client_info": {
           "package_name": "com.solid.getx_mvvm_architecture"

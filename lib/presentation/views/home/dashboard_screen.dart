@@ -26,7 +26,7 @@ class DashboardScreen extends GetView<DashboardController> {
       final selectedIndex = controller.selectedIndex.value;
 
       return Scaffold(
-        backgroundColor: context.colors.surface,
+        // backgroundColor: context.colors.surface,
         body: SafeArea(
           child: Column(
             children: [
